@@ -1,0 +1,7 @@
+groq
+python-dotenv
+pymupdf
+langchain-text-splitters
+sentence-transformers
+numpy
+streamlit
